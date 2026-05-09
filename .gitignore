@@ -1,0 +1,50 @@
+# =========================================================================
+#  AUV Simulation Project — .gitignore
+# =========================================================================
+
+# --- MATLAB autosave / backup files ---
+*.asv
+*.m~
+*.bak
+
+# --- Simulink build artifacts & autosaves ---
+slprj/
+sccprj/
+*.slxc
+*.slx_lock
+*.autosave
+*.autosave_*
+
+# --- MEX binaries (regenerated on build) ---
+*.mex
+*.mexa64
+*.mexw32
+*.mexw64
+*.mexmaci64
+
+# --- Simulation outputs (large, regenerable) ---
+# Comment these out if you want to commit run artefacts.
+data/*.mat
+plots/**/*.mp4
+plots/**/*.avi
+plots/**/*.gif
+
+# --- OS clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors / IDE ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Agent / tooling caches ---
+.claude/
+.anthropic/
+
+# --- Personal notes (not part of the project) ---
+ProjectInstructions.md
+PROJECT_CONTEXT.md
+CLAUDE.md
