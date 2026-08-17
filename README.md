@@ -57,7 +57,6 @@ auv_project/
 ├── test_yaw_dynamics.m      subsystem isolation diagnostic
 ├── PROJECT_CONTEXT.md       running phase-by-phase notes
 ├── README.md                this file
-├── CLAUDE.md                agent context (auto-generated)
 ├── .gitignore
 ├── scripts/                 init_params, build/run helpers
 │   ├── init_params.m
